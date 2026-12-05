@@ -43,7 +43,7 @@ This is a multi-framework Advanced Vehicle Keys System for FiveM. Handles lockin
 
 ## Documentation
 
-https://piotreq-scripts.gitbook.io/piotreq-scripts
+https://pscripts-store.com/docs
 
 ## Need Support?
 
